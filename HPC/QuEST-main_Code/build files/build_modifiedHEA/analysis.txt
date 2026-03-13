@@ -1,0 +1,528 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  us/call  us/call  name    
+ 66.67      0.02     0.02      800    25.00    25.00  applyHEALayer(Qureg, std::vector<double, std::allocator<double> > const&, int, std::basic_ofstream<char, std::char_traits<char> >&, double)
+ 33.33      0.03     0.01       32   312.50   937.50  simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&)
+  0.00      0.03     0.00    25600     0.00     0.00  std::vector<double, std::allocator<double> >::operator[](unsigned long) const
+  0.00      0.03     0.00    14400     0.00     0.00  std::vector<double, std::allocator<double> >::operator[](unsigned long)
+  0.00      0.03     0.00      195     0.00     0.00  std::__new_allocator<double>::~__new_allocator()
+  0.00      0.03     0.00      131     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator()
+  0.00      0.03     0.00       65     0.00     0.00  void std::_Destroy_aux<true>::__destroy<double*>(double*, double*)
+  0.00      0.03     0.00       65     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long)
+  0.00      0.03     0.00       65     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_Vector_impl::_Vector_impl(std::allocator<double> const&)
+  0.00      0.03     0.00       65     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_Vector_impl::~_Vector_impl()
+  0.00      0.03     0.00       65     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_M_deallocate(double*, unsigned long)
+  0.00      0.03     0.00       65     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_Vector_impl_data::_Vector_impl_data()
+  0.00      0.03     0.00       65     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::~_Vector_base()
+  0.00      0.03     0.00       65     0.00     0.00  std::__new_allocator<double>::deallocate(double*, unsigned long)
+  0.00      0.03     0.00       65     0.00     0.00  std::__new_allocator<double>::allocate(unsigned long, void const*)
+  0.00      0.03     0.00       65     0.00     0.00  std::vector<double, std::allocator<double> >::_S_max_size(std::allocator<double> const&)
+  0.00      0.03     0.00       65     0.00     0.00  std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&)
+  0.00      0.03     0.00       65     0.00     0.00  unsigned long const& std::min<unsigned long>(unsigned long const&, unsigned long const&)
+  0.00      0.03     0.00       65     0.00     0.00  void std::_Destroy<double*>(double*, double*)
+  0.00      0.03     0.00       64     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long)
+  0.00      0.03     0.00       64     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&)
+  0.00      0.03     0.00       64     0.00     0.00  std::vector<double, std::allocator<double> >::~vector()
+  0.00      0.03     0.00       64     0.00     0.00  double* std::__fill_n_a<double*, unsigned long, double>(double*, unsigned long, double const&, std::random_access_iterator_tag)
+  0.00      0.03     0.00       64     0.00     0.00  std::__size_to_integer(unsigned long)
+  0.00      0.03     0.00       64     0.00     0.00  double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&)
+  0.00      0.03     0.00       64     0.00     0.00  void std::__fill_a<double*, double>(double*, double*, double const&)
+  0.00      0.03     0.00       64     0.00     0.00  __gnu_cxx::__enable_if<std::__is_scalar<double>::__value, void>::__type std::__fill_a1<double*, double>(double*, double*, double const&)
+  0.00      0.03     0.00       34     0.00     0.00  __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::base() const
+  0.00      0.03     0.00       32     0.00     0.00  generateRandomAngles(int)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::__uninitialized_fill_n<true>::__uninit_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long)
+  0.00      0.03     0.00       32     0.00     0.00  std::vector<double, std::allocator<double> >::_M_fill_initialize(unsigned long, double const&)
+  0.00      0.03     0.00       32     0.00     0.00  std::vector<double, std::allocator<double> >::_M_default_initialize(unsigned long)
+  0.00      0.03     0.00       32     0.00     0.00  std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&)
+  0.00      0.03     0.00       32     0.00     0.00  std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&)
+  0.00      0.03     0.00       32     0.00     0.00  void std::_Construct<double>(double*)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::__addressof<double>(double&)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::uninitialized_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::__uninitialized_fill_n_a<double*, unsigned long, double, double>(double*, unsigned long, double const&, std::allocator<double>&)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::__uninitialized_default_n<double*, unsigned long>(double*, unsigned long)
+  0.00      0.03     0.00       32     0.00     0.00  double* std::__uninitialized_default_n_a<double*, unsigned long, double>(double*, unsigned long, std::allocator<double>&)
+  0.00      0.03     0.00       32     0.00     0.00  operator new(unsigned long, void*)
+  0.00      0.03     0.00       17     0.00     0.00  bool __gnu_cxx::operator!=<double*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&)
+  0.00      0.03     0.00       16     0.00     0.00  __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator++()
+  0.00      0.03     0.00       16     0.00     0.00  __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator*() const
+  0.00      0.03     0.00        2     0.00     0.00  __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::__normal_iterator(double* const&)
+  0.00      0.03     0.00        2     0.00     0.00  std::initializer_list<double>::begin() const
+  0.00      0.03     0.00        2     0.00     0.00  double const* std::__miter_base<double const*>(double const*)
+  0.00      0.03     0.00        2     0.00     0.00  double const* std::__niter_base<double const*>(double const*)
+  0.00      0.03     0.00        1     0.00     0.00  __static_initialization_and_destruction_0()
+  0.00      0.03     0.00        1     0.00     0.00  std::initializer_list<double>::end() const
+  0.00      0.03     0.00        1     0.00     0.00  std::initializer_list<double>::size() const
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__copy_move<false, true, std::random_access_iterator_tag>::__copy_m<double const, double>(double const*, double const*, double*)
+  0.00      0.03     0.00        1     0.00     0.00  std::_Vector_base<double, std::allocator<double> >::_Vector_base(std::allocator<double> const&)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__uninitialized_copy<true>::__uninit_copy<double const*, double*>(double const*, double const*, double*)
+  0.00      0.03     0.00        1     0.00     0.00  void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag)
+  0.00      0.03     0.00        1     0.00     0.00  std::vector<double, std::allocator<double> >::end()
+  0.00      0.03     0.00        1     0.00     0.00  std::vector<double, std::allocator<double> >::begin()
+  0.00      0.03     0.00        1     0.00     0.00  std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__niter_base<double*>(double*)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__niter_wrap<double*>(double* const&, double*)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__copy_move_a1<false, double const*, double*>(double const*, double const*, double*)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__copy_move_a2<false, double const*, double*>(double const*, double const*, double*)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::uninitialized_copy<double const*, double*>(double const*, double const*, double*)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::__uninitialized_copy_a<double const*, double*, double>(double const*, double const*, double*, std::allocator<double>&)
+  0.00      0.03     0.00        1     0.00     0.00  double* std::copy<double const*, double*>(double const*, double const*, double*)
+
+ %         the percentage of the total running time of the
+time       program used by this function.
+
+cumulative a running sum of the number of seconds accounted
+ seconds   for by this function and those listed above it.
+
+ self      the number of seconds accounted for by this
+seconds    function alone.  This is the major sort for this
+           listing.
+
+calls      the number of times this function was invoked, if
+           this function is profiled, else blank.
+
+ self      the average number of milliseconds spent in this
+ms/call    function per call, if this function is profiled,
+	   else blank.
+
+ total     the average number of milliseconds spent in this
+ms/call    function and its descendents per call, if this
+	   function is profiled, else blank.
+
+name       the name of the function.  This is the minor sort
+           for this listing. The index shows the location of
+	   the function in the gprof listing. If the index is
+	   in parenthesis it shows where it would appear in
+	   the gprof listing if it were to be printed.
+
+Copyright (C) 2012-2024 Free Software Foundation, Inc.
+
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved.
+
+		     Call graph (explanation follows)
+
+
+granularity: each sample hit covers 4 byte(s) for 33.33% of 0.03 seconds
+
+index % time    self  children    called     name
+                                                 <spontaneous>
+[1]    100.0    0.00    0.03                 main [1]
+                0.01    0.02      32/32          simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+                0.00    0.00      17/17          bool __gnu_cxx::operator!=<double*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&) [50]
+                0.00    0.00      16/16          __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator*() const [52]
+                0.00    0.00      16/16          __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator++() [51]
+                0.00    0.00       1/1           std::vector<double, std::allocator<double> >::begin() [65]
+                0.00    0.00       1/1           std::vector<double, std::allocator<double> >::end() [64]
+-----------------------------------------------
+                0.01    0.02      32/32          main [1]
+[2]    100.0    0.01    0.02      32         simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+                0.02    0.00     800/800         applyHEALayer(Qureg, std::vector<double, std::allocator<double> > const&, int, std::basic_ofstream<char, std::char_traits<char> >&, double) [3]
+                0.00    0.00    1600/14400       std::vector<double, std::allocator<double> >::operator[](unsigned long) [11]
+                0.00    0.00      64/64          std::vector<double, std::allocator<double> >::~vector() [29]
+                0.00    0.00      32/32          generateRandomAngles(int) [36]
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&) [41]
+                0.00    0.00      32/195         std::__new_allocator<double>::~__new_allocator() [12]
+-----------------------------------------------
+                0.02    0.00     800/800         simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+[3]     66.7    0.02    0.00     800         applyHEALayer(Qureg, std::vector<double, std::allocator<double> > const&, int, std::basic_ofstream<char, std::char_traits<char> >&, double) [3]
+                0.00    0.00   25600/25600       std::vector<double, std::allocator<double> >::operator[](unsigned long) const [10]
+-----------------------------------------------
+                0.00    0.00   25600/25600       applyHEALayer(Qureg, std::vector<double, std::allocator<double> > const&, int, std::basic_ofstream<char, std::char_traits<char> >&, double) [3]
+[10]     0.0    0.00    0.00   25600         std::vector<double, std::allocator<double> >::operator[](unsigned long) const [10]
+-----------------------------------------------
+                0.00    0.00    1600/14400       simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+                0.00    0.00   12800/14400       generateRandomAngles(int) [36]
+[11]     0.0    0.00    0.00   14400         std::vector<double, std::allocator<double> >::operator[](unsigned long) [11]
+-----------------------------------------------
+                0.00    0.00       1/195         __static_initialization_and_destruction_0() [57]
+                0.00    0.00      32/195         generateRandomAngles(int) [36]
+                0.00    0.00      32/195         simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+                0.00    0.00      65/195         std::_Vector_base<double, std::allocator<double> >::_Vector_impl::~_Vector_impl() [17]
+                0.00    0.00      65/195         std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [24]
+[12]     0.0    0.00    0.00     195         std::__new_allocator<double>::~__new_allocator() [12]
+-----------------------------------------------
+                0.00    0.00       2/131         void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [63]
+                0.00    0.00      32/131         std::vector<double, std::allocator<double> >::_M_default_initialize(unsigned long) [40]
+                0.00    0.00      32/131         std::vector<double, std::allocator<double> >::_M_fill_initialize(unsigned long, double const&) [39]
+                0.00    0.00      65/131         std::vector<double, std::allocator<double> >::~vector() [29]
+[13]     0.0    0.00    0.00     131         std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator() [13]
+-----------------------------------------------
+                0.00    0.00      65/65          void std::_Destroy<double*>(double*, double*) [26]
+[14]     0.0    0.00    0.00      65         void std::_Destroy_aux<true>::__destroy<double*>(double*, double*) [14]
+-----------------------------------------------
+                0.00    0.00       1/65          void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [63]
+                0.00    0.00      64/65          std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) [27]
+[15]     0.0    0.00    0.00      65         std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) [15]
+                0.00    0.00      65/65          std::__new_allocator<double>::allocate(unsigned long, void const*) [22]
+-----------------------------------------------
+                0.00    0.00       1/65          std::_Vector_base<double, std::allocator<double> >::_Vector_base(std::allocator<double> const&) [61]
+                0.00    0.00      64/65          std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) [28]
+[16]     0.0    0.00    0.00      65         std::_Vector_base<double, std::allocator<double> >::_Vector_impl::_Vector_impl(std::allocator<double> const&) [16]
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::_Vector_impl_data::_Vector_impl_data() [19]
+-----------------------------------------------
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [20]
+[17]     0.0    0.00    0.00      65         std::_Vector_base<double, std::allocator<double> >::_Vector_impl::~_Vector_impl() [17]
+                0.00    0.00      65/195         std::__new_allocator<double>::~__new_allocator() [12]
+-----------------------------------------------
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [20]
+[18]     0.0    0.00    0.00      65         std::_Vector_base<double, std::allocator<double> >::_M_deallocate(double*, unsigned long) [18]
+                0.00    0.00      65/65          std::__new_allocator<double>::deallocate(double*, unsigned long) [21]
+-----------------------------------------------
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::_Vector_impl::_Vector_impl(std::allocator<double> const&) [16]
+[19]     0.0    0.00    0.00      65         std::_Vector_base<double, std::allocator<double> >::_Vector_impl_data::_Vector_impl_data() [19]
+-----------------------------------------------
+                0.00    0.00      65/65          std::vector<double, std::allocator<double> >::~vector() [29]
+[20]     0.0    0.00    0.00      65         std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [20]
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::_M_deallocate(double*, unsigned long) [18]
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::_Vector_impl::~_Vector_impl() [17]
+-----------------------------------------------
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::_M_deallocate(double*, unsigned long) [18]
+[21]     0.0    0.00    0.00      65         std::__new_allocator<double>::deallocate(double*, unsigned long) [21]
+-----------------------------------------------
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) [15]
+[22]     0.0    0.00    0.00      65         std::__new_allocator<double>::allocate(unsigned long, void const*) [22]
+-----------------------------------------------
+                0.00    0.00      65/65          std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [24]
+[23]     0.0    0.00    0.00      65         std::vector<double, std::allocator<double> >::_S_max_size(std::allocator<double> const&) [23]
+                0.00    0.00      65/65          unsigned long const& std::min<unsigned long>(unsigned long const&, unsigned long const&) [25]
+-----------------------------------------------
+                0.00    0.00       1/65          void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [63]
+                0.00    0.00      32/65          std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&) [42]
+                0.00    0.00      32/65          std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&) [41]
+[24]     0.0    0.00    0.00      65         std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [24]
+                0.00    0.00      65/65          std::vector<double, std::allocator<double> >::_S_max_size(std::allocator<double> const&) [23]
+                0.00    0.00      65/195         std::__new_allocator<double>::~__new_allocator() [12]
+-----------------------------------------------
+                0.00    0.00      65/65          std::vector<double, std::allocator<double> >::_S_max_size(std::allocator<double> const&) [23]
+[25]     0.0    0.00    0.00      65         unsigned long const& std::min<unsigned long>(unsigned long const&, unsigned long const&) [25]
+-----------------------------------------------
+                0.00    0.00      65/65          std::vector<double, std::allocator<double> >::~vector() [29]
+[26]     0.0    0.00    0.00      65         void std::_Destroy<double*>(double*, double*) [26]
+                0.00    0.00      65/65          void std::_Destroy_aux<true>::__destroy<double*>(double*, double*) [14]
+-----------------------------------------------
+                0.00    0.00      64/64          std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) [28]
+[27]     0.0    0.00    0.00      64         std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) [27]
+                0.00    0.00      64/65          std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) [15]
+-----------------------------------------------
+                0.00    0.00      32/64          std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&) [42]
+                0.00    0.00      32/64          std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&) [41]
+[28]     0.0    0.00    0.00      64         std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) [28]
+                0.00    0.00      64/65          std::_Vector_base<double, std::allocator<double> >::_Vector_impl::_Vector_impl(std::allocator<double> const&) [16]
+                0.00    0.00      64/64          std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) [27]
+-----------------------------------------------
+                0.00    0.00      64/64          simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+[29]     0.0    0.00    0.00      64         std::vector<double, std::allocator<double> >::~vector() [29]
+                0.00    0.00      65/131         std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator() [13]
+                0.00    0.00      65/65          void std::_Destroy<double*>(double*, double*) [26]
+                0.00    0.00      65/65          std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [20]
+-----------------------------------------------
+                0.00    0.00      64/64          double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [32]
+[30]     0.0    0.00    0.00      64         double* std::__fill_n_a<double*, unsigned long, double>(double*, unsigned long, double const&, std::random_access_iterator_tag) [30]
+                0.00    0.00      64/64          void std::__fill_a<double*, double>(double*, double*, double const&) [33]
+-----------------------------------------------
+                0.00    0.00      64/64          double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [32]
+[31]     0.0    0.00    0.00      64         std::__size_to_integer(unsigned long) [31]
+-----------------------------------------------
+                0.00    0.00      32/64          double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long) [38]
+                0.00    0.00      32/64          double* std::__uninitialized_fill_n<true>::__uninit_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [37]
+[32]     0.0    0.00    0.00      64         double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [32]
+                0.00    0.00      64/64          std::__size_to_integer(unsigned long) [31]
+                0.00    0.00      64/64          double* std::__fill_n_a<double*, unsigned long, double>(double*, unsigned long, double const&, std::random_access_iterator_tag) [30]
+-----------------------------------------------
+                0.00    0.00      64/64          double* std::__fill_n_a<double*, unsigned long, double>(double*, unsigned long, double const&, std::random_access_iterator_tag) [30]
+[33]     0.0    0.00    0.00      64         void std::__fill_a<double*, double>(double*, double*, double const&) [33]
+                0.00    0.00      64/64          __gnu_cxx::__enable_if<std::__is_scalar<double>::__value, void>::__type std::__fill_a1<double*, double>(double*, double*, double const&) [34]
+-----------------------------------------------
+                0.00    0.00      64/64          void std::__fill_a<double*, double>(double*, double*, double const&) [33]
+[34]     0.0    0.00    0.00      64         __gnu_cxx::__enable_if<std::__is_scalar<double>::__value, void>::__type std::__fill_a1<double*, double>(double*, double*, double const&) [34]
+-----------------------------------------------
+                0.00    0.00      34/34          bool __gnu_cxx::operator!=<double*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&) [50]
+[35]     0.0    0.00    0.00      34         __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::base() const [35]
+-----------------------------------------------
+                0.00    0.00      32/32          simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+[36]     0.0    0.00    0.00      32         generateRandomAngles(int) [36]
+                0.00    0.00   12800/14400       std::vector<double, std::allocator<double> >::operator[](unsigned long) [11]
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&) [42]
+                0.00    0.00      32/195         std::__new_allocator<double>::~__new_allocator() [12]
+-----------------------------------------------
+                0.00    0.00      32/32          double* std::uninitialized_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [45]
+[37]     0.0    0.00    0.00      32         double* std::__uninitialized_fill_n<true>::__uninit_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [37]
+                0.00    0.00      32/64          double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [32]
+-----------------------------------------------
+                0.00    0.00      32/32          double* std::__uninitialized_default_n<double*, unsigned long>(double*, unsigned long) [47]
+[38]     0.0    0.00    0.00      32         double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long) [38]
+                0.00    0.00      32/32          double* std::__addressof<double>(double&) [44]
+                0.00    0.00      32/32          void std::_Construct<double>(double*) [43]
+                0.00    0.00      32/64          double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [32]
+-----------------------------------------------
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&) [41]
+[39]     0.0    0.00    0.00      32         std::vector<double, std::allocator<double> >::_M_fill_initialize(unsigned long, double const&) [39]
+                0.00    0.00      32/131         std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator() [13]
+                0.00    0.00      32/32          double* std::__uninitialized_fill_n_a<double*, unsigned long, double, double>(double*, unsigned long, double const&, std::allocator<double>&) [46]
+-----------------------------------------------
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&) [42]
+[40]     0.0    0.00    0.00      32         std::vector<double, std::allocator<double> >::_M_default_initialize(unsigned long) [40]
+                0.00    0.00      32/131         std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator() [13]
+                0.00    0.00      32/32          double* std::__uninitialized_default_n_a<double*, unsigned long, double>(double*, unsigned long, std::allocator<double>&) [48]
+-----------------------------------------------
+                0.00    0.00      32/32          simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [2]
+[41]     0.0    0.00    0.00      32         std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&) [41]
+                0.00    0.00      32/65          std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [24]
+                0.00    0.00      32/64          std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) [28]
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::_M_fill_initialize(unsigned long, double const&) [39]
+-----------------------------------------------
+                0.00    0.00      32/32          generateRandomAngles(int) [36]
+[42]     0.0    0.00    0.00      32         std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&) [42]
+                0.00    0.00      32/65          std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [24]
+                0.00    0.00      32/64          std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) [28]
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::_M_default_initialize(unsigned long) [40]
+-----------------------------------------------
+                0.00    0.00      32/32          double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long) [38]
+[43]     0.0    0.00    0.00      32         void std::_Construct<double>(double*) [43]
+                0.00    0.00      32/32          operator new(unsigned long, void*) [49]
+-----------------------------------------------
+                0.00    0.00      32/32          double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long) [38]
+[44]     0.0    0.00    0.00      32         double* std::__addressof<double>(double&) [44]
+-----------------------------------------------
+                0.00    0.00      32/32          double* std::__uninitialized_fill_n_a<double*, unsigned long, double, double>(double*, unsigned long, double const&, std::allocator<double>&) [46]
+[45]     0.0    0.00    0.00      32         double* std::uninitialized_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [45]
+                0.00    0.00      32/32          double* std::__uninitialized_fill_n<true>::__uninit_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [37]
+-----------------------------------------------
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::_M_fill_initialize(unsigned long, double const&) [39]
+[46]     0.0    0.00    0.00      32         double* std::__uninitialized_fill_n_a<double*, unsigned long, double, double>(double*, unsigned long, double const&, std::allocator<double>&) [46]
+                0.00    0.00      32/32          double* std::uninitialized_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [45]
+-----------------------------------------------
+                0.00    0.00      32/32          double* std::__uninitialized_default_n_a<double*, unsigned long, double>(double*, unsigned long, std::allocator<double>&) [48]
+[47]     0.0    0.00    0.00      32         double* std::__uninitialized_default_n<double*, unsigned long>(double*, unsigned long) [47]
+                0.00    0.00      32/32          double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long) [38]
+-----------------------------------------------
+                0.00    0.00      32/32          std::vector<double, std::allocator<double> >::_M_default_initialize(unsigned long) [40]
+[48]     0.0    0.00    0.00      32         double* std::__uninitialized_default_n_a<double*, unsigned long, double>(double*, unsigned long, std::allocator<double>&) [48]
+                0.00    0.00      32/32          double* std::__uninitialized_default_n<double*, unsigned long>(double*, unsigned long) [47]
+-----------------------------------------------
+                0.00    0.00      32/32          void std::_Construct<double>(double*) [43]
+[49]     0.0    0.00    0.00      32         operator new(unsigned long, void*) [49]
+-----------------------------------------------
+                0.00    0.00      17/17          main [1]
+[50]     0.0    0.00    0.00      17         bool __gnu_cxx::operator!=<double*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&) [50]
+                0.00    0.00      34/34          __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::base() const [35]
+-----------------------------------------------
+                0.00    0.00      16/16          main [1]
+[51]     0.0    0.00    0.00      16         __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator++() [51]
+-----------------------------------------------
+                0.00    0.00      16/16          main [1]
+[52]     0.0    0.00    0.00      16         __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator*() const [52]
+-----------------------------------------------
+                0.00    0.00       1/2           std::vector<double, std::allocator<double> >::begin() [65]
+                0.00    0.00       1/2           std::vector<double, std::allocator<double> >::end() [64]
+[53]     0.0    0.00    0.00       2         __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::__normal_iterator(double* const&) [53]
+-----------------------------------------------
+                0.00    0.00       1/2           std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [66]
+                0.00    0.00       1/2           std::initializer_list<double>::end() const [58]
+[54]     0.0    0.00    0.00       2         std::initializer_list<double>::begin() const [54]
+-----------------------------------------------
+                0.00    0.00       2/2           double* std::copy<double const*, double*>(double const*, double const*, double*) [74]
+[55]     0.0    0.00    0.00       2         double const* std::__miter_base<double const*>(double const*) [55]
+-----------------------------------------------
+                0.00    0.00       2/2           double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*) [69]
+[56]     0.0    0.00    0.00       2         double const* std::__niter_base<double const*>(double const*) [56]
+-----------------------------------------------
+                0.00    0.00       1/1           _GLOBAL__sub_I_NOISE_LEVELS [75]
+[57]     0.0    0.00    0.00       1         __static_initialization_and_destruction_0() [57]
+                0.00    0.00       1/1           std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [66]
+                0.00    0.00       1/195         std::__new_allocator<double>::~__new_allocator() [12]
+-----------------------------------------------
+                0.00    0.00       1/1           std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [66]
+[58]     0.0    0.00    0.00       1         std::initializer_list<double>::end() const [58]
+                0.00    0.00       1/2           std::initializer_list<double>::begin() const [54]
+                0.00    0.00       1/1           std::initializer_list<double>::size() const [59]
+-----------------------------------------------
+                0.00    0.00       1/1           std::initializer_list<double>::end() const [58]
+[59]     0.0    0.00    0.00       1         std::initializer_list<double>::size() const [59]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__copy_move_a2<false, double const*, double*>(double const*, double const*, double*) [71]
+[60]     0.0    0.00    0.00       1         double* std::__copy_move<false, true, std::random_access_iterator_tag>::__copy_m<double const, double>(double const*, double const*, double*) [60]
+-----------------------------------------------
+                0.00    0.00       1/1           std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [66]
+[61]     0.0    0.00    0.00       1         std::_Vector_base<double, std::allocator<double> >::_Vector_base(std::allocator<double> const&) [61]
+                0.00    0.00       1/65          std::_Vector_base<double, std::allocator<double> >::_Vector_impl::_Vector_impl(std::allocator<double> const&) [16]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::uninitialized_copy<double const*, double*>(double const*, double const*, double*) [72]
+[62]     0.0    0.00    0.00       1         double* std::__uninitialized_copy<true>::__uninit_copy<double const*, double*>(double const*, double const*, double*) [62]
+                0.00    0.00       1/1           double* std::copy<double const*, double*>(double const*, double const*, double*) [74]
+-----------------------------------------------
+                0.00    0.00       1/1           std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [66]
+[63]     0.0    0.00    0.00       1         void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [63]
+                0.00    0.00       2/131         std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator() [13]
+                0.00    0.00       1/65          std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [24]
+                0.00    0.00       1/65          std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) [15]
+                0.00    0.00       1/1           double* std::__uninitialized_copy_a<double const*, double*, double>(double const*, double const*, double*, std::allocator<double>&) [73]
+-----------------------------------------------
+                0.00    0.00       1/1           main [1]
+[64]     0.0    0.00    0.00       1         std::vector<double, std::allocator<double> >::end() [64]
+                0.00    0.00       1/2           __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::__normal_iterator(double* const&) [53]
+-----------------------------------------------
+                0.00    0.00       1/1           main [1]
+[65]     0.0    0.00    0.00       1         std::vector<double, std::allocator<double> >::begin() [65]
+                0.00    0.00       1/2           __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::__normal_iterator(double* const&) [53]
+-----------------------------------------------
+                0.00    0.00       1/1           __static_initialization_and_destruction_0() [57]
+[66]     0.0    0.00    0.00       1         std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [66]
+                0.00    0.00       1/1           std::initializer_list<double>::end() const [58]
+                0.00    0.00       1/1           std::_Vector_base<double, std::allocator<double> >::_Vector_base(std::allocator<double> const&) [61]
+                0.00    0.00       1/2           std::initializer_list<double>::begin() const [54]
+                0.00    0.00       1/1           void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [63]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*) [69]
+[67]     0.0    0.00    0.00       1         double* std::__niter_base<double*>(double*) [67]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*) [69]
+[68]     0.0    0.00    0.00       1         double* std::__niter_wrap<double*>(double* const&, double*) [68]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::copy<double const*, double*>(double const*, double const*, double*) [74]
+[69]     0.0    0.00    0.00       1         double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*) [69]
+                0.00    0.00       2/2           double const* std::__niter_base<double const*>(double const*) [56]
+                0.00    0.00       1/1           double* std::__niter_base<double*>(double*) [67]
+                0.00    0.00       1/1           double* std::__copy_move_a1<false, double const*, double*>(double const*, double const*, double*) [70]
+                0.00    0.00       1/1           double* std::__niter_wrap<double*>(double* const&, double*) [68]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*) [69]
+[70]     0.0    0.00    0.00       1         double* std::__copy_move_a1<false, double const*, double*>(double const*, double const*, double*) [70]
+                0.00    0.00       1/1           double* std::__copy_move_a2<false, double const*, double*>(double const*, double const*, double*) [71]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__copy_move_a1<false, double const*, double*>(double const*, double const*, double*) [70]
+[71]     0.0    0.00    0.00       1         double* std::__copy_move_a2<false, double const*, double*>(double const*, double const*, double*) [71]
+                0.00    0.00       1/1           double* std::__copy_move<false, true, std::random_access_iterator_tag>::__copy_m<double const, double>(double const*, double const*, double*) [60]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__uninitialized_copy_a<double const*, double*, double>(double const*, double const*, double*, std::allocator<double>&) [73]
+[72]     0.0    0.00    0.00       1         double* std::uninitialized_copy<double const*, double*>(double const*, double const*, double*) [72]
+                0.00    0.00       1/1           double* std::__uninitialized_copy<true>::__uninit_copy<double const*, double*>(double const*, double const*, double*) [62]
+-----------------------------------------------
+                0.00    0.00       1/1           void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [63]
+[73]     0.0    0.00    0.00       1         double* std::__uninitialized_copy_a<double const*, double*, double>(double const*, double const*, double*, std::allocator<double>&) [73]
+                0.00    0.00       1/1           double* std::uninitialized_copy<double const*, double*>(double const*, double const*, double*) [72]
+-----------------------------------------------
+                0.00    0.00       1/1           double* std::__uninitialized_copy<true>::__uninit_copy<double const*, double*>(double const*, double const*, double*) [62]
+[74]     0.0    0.00    0.00       1         double* std::copy<double const*, double*>(double const*, double const*, double*) [74]
+                0.00    0.00       2/2           double const* std::__miter_base<double const*>(double const*) [55]
+                0.00    0.00       1/1           double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*) [69]
+-----------------------------------------------
+
+ This table describes the call tree of the program, and was sorted by
+ the total amount of time spent in each function and its children.
+
+ Each entry in this table consists of several lines.  The line with the
+ index number at the left hand margin lists the current function.
+ The lines above it list the functions that called this function,
+ and the lines below it list the functions this one called.
+ This line lists:
+     index	A unique number given to each element of the table.
+		Index numbers are sorted numerically.
+		The index number is printed next to every function name so
+		it is easier to look up where the function is in the table.
+
+     % time	This is the percentage of the `total' time that was spent
+		in this function and its children.  Note that due to
+		different viewpoints, functions excluded by options, etc,
+		these numbers will NOT add up to 100%.
+
+     self	This is the total amount of time spent in this function.
+
+     children	This is the total amount of time propagated into this
+		function by its children.
+
+     called	This is the number of times the function was called.
+		If the function called itself recursively, the number
+		only includes non-recursive calls, and is followed by
+		a `+' and the number of recursive calls.
+
+     name	The name of the current function.  The index number is
+		printed after it.  If the function is a member of a
+		cycle, the cycle number is printed between the
+		function's name and the index number.
+
+
+ For the function's parents, the fields have the following meanings:
+
+     self	This is the amount of time that was propagated directly
+		from the function into this parent.
+
+     children	This is the amount of time that was propagated from
+		the function's children into this parent.
+
+     called	This is the number of times this parent called the
+		function `/' the total number of times the function
+		was called.  Recursive calls to the function are not
+		included in the number after the `/'.
+
+     name	This is the name of the parent.  The parent's index
+		number is printed after it.  If the parent is a
+		member of a cycle, the cycle number is printed between
+		the name and the index number.
+
+ If the parents of the function cannot be determined, the word
+ `<spontaneous>' is printed in the `name' field, and all the other
+ fields are blank.
+
+ For the function's children, the fields have the following meanings:
+
+     self	This is the amount of time that was propagated directly
+		from the child into the function.
+
+     children	This is the amount of time that was propagated from the
+		child's children to the function.
+
+     called	This is the number of times the function called
+		this child `/' the total number of times the child
+		was called.  Recursive calls by the child are not
+		listed in the number after the `/'.
+
+     name	This is the name of the child.  The child's index
+		number is printed after it.  If the child is a
+		member of a cycle, the cycle number is printed
+		between the name and the index number.
+
+ If there are any cycles (circles) in the call graph, there is an
+ entry for the cycle-as-a-whole.  This entry shows who called the
+ cycle (as parents) and the members of the cycle (as children.)
+ The `+' recursive calls entry shows the number of function calls that
+ were internal to the cycle, and the calls entry for each member shows,
+ for that member, how many times it was called from other members of
+ the cycle.
+
+Copyright (C) 2012-2024 Free Software Foundation, Inc.
+
+Copying and distribution of this file, with or without modification,
+are permitted in any medium without royalty provided the copyright
+notice and this notice are preserved.
+
+Index by function name
+
+   [2] simulateHEA(Qureg, double, bool, std::basic_ofstream<char, std::char_traits<char> >&, std::basic_ofstream<char, std::char_traits<char> >&, double&) [61] std::_Vector_base<double, std::allocator<double> >::_Vector_base(std::allocator<double> const&) [55] double const* std::__miter_base<double const*>(double const*)
+   [3] applyHEALayer(Qureg, std::vector<double, std::allocator<double> > const&, int, std::basic_ofstream<char, std::char_traits<char> >&, double) [20] std::_Vector_base<double, std::allocator<double> >::~_Vector_base() [56] double const* std::__niter_base<double const*>(double const*)
+  [36] generateRandomAngles(int) [21] std::__new_allocator<double>::deallocate(double*, unsigned long) [67] double* std::__niter_base<double*>(double*)
+  [57] __static_initialization_and_destruction_0() [22] std::__new_allocator<double>::allocate(unsigned long, void const*) [68] double* std::__niter_wrap<double*>(double* const&, double*)
+  [53] __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::__normal_iterator(double* const&) [12] std::__new_allocator<double>::~__new_allocator() [69] double* std::__copy_move_a<false, double const*, double*>(double const*, double const*, double*)
+  [51] __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator++() [62] double* std::__uninitialized_copy<true>::__uninit_copy<double const*, double*>(double const*, double const*, double*) [70] double* std::__copy_move_a1<false, double const*, double*>(double const*, double const*, double*)
+  [50] bool __gnu_cxx::operator!=<double*, std::vector<double, std::allocator<double> > >(__gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&, __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > > const&) [37] double* std::__uninitialized_fill_n<true>::__uninit_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&) [71] double* std::__copy_move_a2<false, double const*, double*>(double const*, double const*, double*)
+  [35] __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::base() const [38] double* std::__uninitialized_default_n_1<true>::__uninit_default_n<double*, unsigned long>(double*, unsigned long) [31] std::__size_to_integer(unsigned long)
+  [52] __gnu_cxx::__normal_iterator<double*, std::vector<double, std::allocator<double> > >::operator*() const [23] std::vector<double, std::allocator<double> >::_S_max_size(std::allocator<double> const&) [72] double* std::uninitialized_copy<double const*, double*>(double const*, double const*, double*)
+  [58] std::initializer_list<double>::end() const [24] std::vector<double, std::allocator<double> >::_S_check_init_len(unsigned long, std::allocator<double> const&) [45] double* std::uninitialized_fill_n<double*, unsigned long, double>(double*, unsigned long, double const&)
+  [59] std::initializer_list<double>::size() const [39] std::vector<double, std::allocator<double> >::_M_fill_initialize(unsigned long, double const&) [73] double* std::__uninitialized_copy_a<double const*, double*, double>(double const*, double const*, double*, std::allocator<double>&)
+  [54] std::initializer_list<double>::begin() const [63] void std::vector<double, std::allocator<double> >::_M_range_initialize<double const*>(double const*, double const*, std::forward_iterator_tag) [46] double* std::__uninitialized_fill_n_a<double*, unsigned long, double, double>(double*, unsigned long, double const&, std::allocator<double>&)
+  [10] std::vector<double, std::allocator<double> >::operator[](unsigned long) const [40] std::vector<double, std::allocator<double> >::_M_default_initialize(unsigned long) [47] double* std::__uninitialized_default_n<double*, unsigned long>(double*, unsigned long)
+  [60] double* std::__copy_move<false, true, std::random_access_iterator_tag>::__copy_m<double const, double>(double const*, double const*, double*) [64] std::vector<double, std::allocator<double> >::end() [48] double* std::__uninitialized_default_n_a<double*, unsigned long, double>(double*, unsigned long, std::allocator<double>&)
+  [14] void std::_Destroy_aux<true>::__destroy<double*>(double*, double*) [65] std::vector<double, std::allocator<double> >::begin() [25] unsigned long const& std::min<unsigned long>(unsigned long const&, unsigned long const&)
+  [15] std::_Vector_base<double, std::allocator<double> >::_M_allocate(unsigned long) [41] std::vector<double, std::allocator<double> >::vector(unsigned long, double const&, std::allocator<double> const&) [74] double* std::copy<double const*, double*>(double const*, double const*, double*)
+  [16] std::_Vector_base<double, std::allocator<double> >::_Vector_impl::_Vector_impl(std::allocator<double> const&) [66] std::vector<double, std::allocator<double> >::vector(std::initializer_list<double>, std::allocator<double> const&) [32] double* std::fill_n<double*, unsigned long, double>(double*, unsigned long, double const&)
+  [17] std::_Vector_base<double, std::allocator<double> >::_Vector_impl::~_Vector_impl() [42] std::vector<double, std::allocator<double> >::vector(unsigned long, std::allocator<double> const&) [26] void std::_Destroy<double*>(double*, double*)
+  [18] std::_Vector_base<double, std::allocator<double> >::_M_deallocate(double*, unsigned long) [29] std::vector<double, std::allocator<double> >::~vector() [33] void std::__fill_a<double*, double>(double*, double*, double const&)
+  [27] std::_Vector_base<double, std::allocator<double> >::_M_create_storage(unsigned long) [11] std::vector<double, std::allocator<double> >::operator[](unsigned long) [34] __gnu_cxx::__enable_if<std::__is_scalar<double>::__value, void>::__type std::__fill_a1<double*, double>(double*, double*, double const&)
+  [19] std::_Vector_base<double, std::allocator<double> >::_Vector_impl_data::_Vector_impl_data() [43] void std::_Construct<double>(double*) [49] operator new(unsigned long, void*)
+  [13] std::_Vector_base<double, std::allocator<double> >::_M_get_Tp_allocator() [30] double* std::__fill_n_a<double*, unsigned long, double>(double*, unsigned long, double const&, std::random_access_iterator_tag)
+  [28] std::_Vector_base<double, std::allocator<double> >::_Vector_base(unsigned long, std::allocator<double> const&) [44] double* std::__addressof<double>(double&)

@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/src/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/src/api/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/src/comm/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/src/core/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/src/cpu/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/src/gpu/cmake_install.cmake",
+		"/Users/tejaspagare/Downloads/Rohit/HPC/QuEST-main/build/quest/include/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
