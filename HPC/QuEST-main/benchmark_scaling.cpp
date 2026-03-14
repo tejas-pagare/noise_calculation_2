@@ -16,8 +16,8 @@ double get_wall_time() {
 // Function to run a single scaling test and record time
 void runScalingBenchmark(QuESTEnv env, int numQubits, int numThreads,
                          std::string noiseType, std::ofstream &outFile) {
-  // Adaptive threading: for small qubit counts, overhead dominates — use 1 thread
-  int effectiveThreads = (numQubits < 8) ? 1 : numThreads;
+  // Disabled adaptive threading to allow varying threads across all qubit sizes
+  int effectiveThreads = numThreads;
   omp_set_num_threads(effectiveThreads);
 
   Qureg qureg = createDensityQureg(numQubits);
@@ -69,10 +69,9 @@ int main(int argc, char **argv) {
   out << "NoiseType,NumQubits,NumThreads,ExecutionTimeMs,ErrorMagnitude\n";
 
   // Test across different thread counts and qubit sizes
-  std::vector<int> threadCounts = {1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 18, 20};
-  std::vector<int> qubitCounts = {2,  4, 6, 8,
-                                  10, 12}; // Density matrices scale at O(4^N),
-                                           // larger sizes take much longer
+  std::vector<int> threadCounts = {1, 2,  3,  4,  5,  6,  7,
+                                   8, 10, 12, 14, 16, 18, 20};
+  std::vector<int> qubitCounts = {2, 3, 4, 5, 6, 7, 8}; // Qubits 2 to 8
   std::vector<std::string> noises = {"Dephasing", "Depolarising", "AmpDamping",
                                      "BitFlip"};
 
