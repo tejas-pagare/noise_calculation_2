@@ -322,30 +322,36 @@ void mixDephasingTracked(Qureg qureg, int qubit, qreal prob, qreal *errorOut) {
 
   validate_quregIsDensityMatrix(qureg, __func__);
 
-  long long int dim = qureg.numAmpsPerNode; // total number of elements in rho
+  long long int dim = qureg.numAmpsPerNode; // total elements in rho
+  long long int N = (long long int)sqrt((double)dim); // matrix dimension
 
-  // Capture full real part of rho BEFORE
+  // Capture BOTH real AND imaginary parts of off-diagonal elements BEFORE dephasing.
+  // Dephasing decays off-diagonal coherences (complex values), so we must track
+  // both components to correctly measure the error.
   qreal *beforeRe = (qreal *)malloc(dim * sizeof(qreal));
+  qreal *beforeIm = (qreal *)malloc(dim * sizeof(qreal));
+
 #pragma omp parallel for
   for (long long int i = 0; i < dim; i++) {
     beforeRe[i] = qureg.cpuAmps[i].real();
+    beforeIm[i] = qureg.cpuAmps[i].imag();
   }
 
-  // Apply decoherence
+  // Apply dephasing
   localiser_densmatr_oneQubitDephasing(qureg, qubit, prob);
 
-  // Compare all off-diagonal real parts
-  long long int N = (long long int)sqrt(dim);
+  // Compare off-diagonal elements AFTER vs BEFORE (both real and imaginary)
   qreal localError = 0;
 #pragma omp parallel for reduction(+ : localError)
   for (long long int i = 0; i < N; i++) {
     for (long long int j = 0; j < N; j++) {
       if (i == j)
-        continue; // skip diagonal
+        continue; // diagonal populations unchanged by dephasing — skip
 
       long long int idx = i * N + j;
-      qreal afterRe = qureg.cpuAmps[idx].real();
-      localError += fabs(afterRe - beforeRe[idx]);
+      qreal dRe = qureg.cpuAmps[idx].real() - beforeRe[idx];
+      qreal dIm = qureg.cpuAmps[idx].imag() - beforeIm[idx];
+      localError += sqrt(dRe * dRe + dIm * dIm); // magnitude of complex change
     }
   }
 
@@ -353,6 +359,7 @@ void mixDephasingTracked(Qureg qureg, int qubit, qreal prob, qreal *errorOut) {
     *errorOut = localError;
 
   free(beforeRe);
+  free(beforeIm);
 }
 
 void mixDepolarisingTracked(Qureg qureg, int qubit, qreal prob,

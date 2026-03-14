@@ -1,0 +1,8 @@
+# Build output directory (binaries, cmake files, compiled objects)
+build/
+
+# Generated graph images
+*.png
+
+# OS files
+.DS_Store
