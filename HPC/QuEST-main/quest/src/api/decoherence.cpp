@@ -331,14 +331,20 @@ void mixDephasingTracked(Qureg qureg, int qubit, qreal prob, qreal *errorOut) {
   qreal *beforeRe = (qreal *)malloc(dim * sizeof(qreal));
   qreal *beforeIm = (qreal *)malloc(dim * sizeof(qreal));
 
+  // Sync GPU -> CPU so cpuAmps reflect the latest GPU state (no-op if not GPU-accelerated)
+  syncQuregFromGpu(qureg);
+
 #pragma omp parallel for
   for (long long int i = 0; i < dim; i++) {
     beforeRe[i] = qureg.cpuAmps[i].real();
     beforeIm[i] = qureg.cpuAmps[i].imag();
   }
 
-  // Apply dephasing
+  // Apply dephasing (runs on GPU when CUDA is enabled)
   localiser_densmatr_oneQubitDephasing(qureg, qubit, prob);
+
+  // Sync GPU -> CPU again to read the "after" state
+  syncQuregFromGpu(qureg);
 
   // Compare off-diagonal elements AFTER vs BEFORE (both real and imaginary)
   qreal localError = 0;
@@ -378,12 +384,19 @@ void mixDepolarisingTracked(Qureg qureg, int qubit, qreal prob,
   long long int dim = qureg.numAmpsPerNode;
 
   qreal *beforeRe = (qreal *)malloc(dim * sizeof(qreal));
+
+  // Sync GPU -> CPU before reading "before" snapshot
+  syncQuregFromGpu(qureg);
+
 #pragma omp parallel for
   for (long long int i = 0; i < dim; i++) {
     beforeRe[i] = qureg.cpuAmps[i].real();
   }
 
   localiser_densmatr_oneQubitDepolarising(qureg, qubit, prob);
+
+  // Sync GPU -> CPU after noise application
+  syncQuregFromGpu(qureg);
 
   qreal localError = 0;
 #pragma omp parallel for reduction(+ : localError)
@@ -413,12 +426,19 @@ void mixDampingTracked(Qureg qureg, int qubit, qreal prob, qreal *errorOut) {
   long long int dim = qureg.numAmpsPerNode;
 
   qreal *beforeRe = (qreal *)malloc(dim * sizeof(qreal));
+
+  // Sync GPU -> CPU before reading "before" snapshot
+  syncQuregFromGpu(qureg);
+
 #pragma omp parallel for
   for (long long int i = 0; i < dim; i++) {
     beforeRe[i] = qureg.cpuAmps[i].real();
   }
 
   localiser_densmatr_oneQubitDamping(qureg, qubit, prob);
+
+  // Sync GPU -> CPU after noise application
+  syncQuregFromGpu(qureg);
 
   qreal localError = 0;
 #pragma omp parallel for reduction(+ : localError)
@@ -449,12 +469,19 @@ void mixPaulisTracked(Qureg qureg, int qubit, qreal probX, qreal probY,
   long long int dim = qureg.numAmpsPerNode;
 
   qreal *beforeRe = (qreal *)malloc(dim * sizeof(qreal));
+
+  // Sync GPU -> CPU before reading "before" snapshot
+  syncQuregFromGpu(qureg);
+
 #pragma omp parallel for
   for (long long int i = 0; i < dim; i++) {
     beforeRe[i] = qureg.cpuAmps[i].real();
   }
 
   localiser_densmatr_oneQubitPauliChannel(qureg, qubit, probX, probY, probZ);
+
+  // Sync GPU -> CPU after noise application
+  syncQuregFromGpu(qureg);
 
   qreal localError = 0;
 #pragma omp parallel for reduction(+ : localError)
